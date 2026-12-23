@@ -1,18 +1,184 @@
-![ghanialzyad](img/github-header-banner.png)
-# 💫 About Me:
+<!-- HERO PROFILE CARD -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/ghanial-zyad/">
+    <img src="./assets/hero-card.png" width="100%" alt="Ghani al-Zyad | EVOLT" />
+  </a>
+</p>
 
-### Halo, saya Ghani Al-Zyad 👋<br><br>> **Guru Matematika, Koding & AI (Jenjang MA) | Data Analyst Enthusiast | Full-Stack Developer Learner**<br><br>Menjembatani logika matematika, wawasan berbasis data, dan pengembangan web modern untuk menciptakan solusi digital yang berdampak.<br><br>* **Backend & Scripting:** Python, PHP, Django, Flask, FastAPI, Laravel<br>* **Frontend & Styling:** Next.js, React, Vite, Tailwind CSS<br>* **Database:** MySQL, SQLite<br>* **Data & Visualisasi:** Google Colab, Looker Studio<br>* **Editor & Terminal:** Sublime Text 4, Git Bash<br>
+<div align="center">
+  <a href="https://ghani-portofolio-six.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=E4E4E7&center=true&vCenter=true&width=520&lines=Data+Analyst;Laravel+%26+Full-Stack+Web+Developer;Building+Real-World+Projects;Always+Learning+%26+Improving" alt="Typing SVG" />
+  </a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ghanyhahaa/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://id.linkedin.com/in/ghanial-zyad/en) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ghaniazyad@gmail.com) 
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=GhaniAlzyad&label=Views&color=3f3f46&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/GhaniAlzyad?label=Followers&style=flat-square&color=3f3f46&labelColor=161b22" alt="Followers" />
+  </p>
+</div>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+---
 
+### About Me
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=GhaniAlzyad&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=GhaniAlzyad&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=GhaniAlzyad&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Halo, saya Ghani Al-Zyad (`EVOLT`), seorang Mahasiswa *data Analyst* yang suka menganalisa Data untuk membantu pengambilan Keputusan secara langsung dari ide menjadi nyata.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Saat ini saya sedang fokus mengajar di sekolah untuk jenjang Menengah Atas dan pengembangan aplikasi Full-Stack. Bagi saya, belajar paling efektif adalah lewat praktik langsung, eksperimen, dan kolaborasi.
+
+Kalau mau diskusi soal project, kolaborasi, atau sekadar ngobrol soal ngoding, hubung saya aja stand by 24 jam /hari kecuali pas Tidur.
+
+---
+
+### Currently Working On
+
+- **Currently working on:** Sistem Informasi untuk YPI ARROJA
+- **Currently learning:** Full Stack Development
+- **Open to collaborate on:** Open-source web & google colab
+- **Ask me about:** Python & Laravel
+
+---
+
+<div align="center">
+
+### Tech Stack
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react,vue,python" alt="Frontend" />
+</p>
+
+**Backend & Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,sqlite,postgres,python" alt="Backend &amp; Database" />
+</p>
+
+**Tools & Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Tools &amp; Design" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+### Featured   Projects
+
+<p>
+  <a href="https://github.com/GhaniAlzyad/lms-sekolah.git">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=GhaniAlzyad&repo=lms-sekolah&theme=dracula&border_radius=6" alt="Learning Management System" />
+  </a>
+  <a href="https://github.com/GhaniAlzyad/keuangan-sekolah.git">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=GhaniAlzyad&repo=keuangan-sekolah&theme=dracula&border_radius=6" alt="Sistem Keuangan" />
+  </a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+### What I Focus On
+
+<table>
+  <tr>
+    <th align="center" width="160">Frontend</th>
+    <th align="center" width="160">Backend</th>
+    <th align="center" width="160">Tools &amp; Other</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      HTML &amp; CSS<br/>
+      JavaScript &amp; TS<br/>
+      React &amp; Vue<br/>
+      Responsive UI
+    </td>
+    <td align="center" valign="top">
+      Laravel<br/>
+      PHP<br/>
+      Node.js<br/>
+      MySQL &amp; Auth
+    </td>
+    <td align="center" valign="top">
+      Git &amp; GitHub<br/>
+      Figma UI/UX<br/>
+      Clean Code<br/>
+      Deployment
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+### GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhaniAlzyad&show_icons=true&theme=dracula&border_radius=6" alt="GhaniAlzyad GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhaniAlzyad&layout=compact&theme=dracula&border_radius=6" alt="Most Used Languages" />
+</p>
+
+<p>
+  <img height="165" src="https://streak-stats.demolab.com?user=GhaniAlzyad&theme=dracula&border_radius=6" alt="GitHub Streak" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+### Activity Graph
+
+<p>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GhaniAlzyad&bg_color=0d1117&color=c9d1d9&line=52525b&point=e4e4e7&area=true" width="100%" alt="GitHub Activity Graph" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GhaniAlzyad/GhaniAlzyad/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GhaniAlzyad/GhaniAlzyad/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/GhaniAlzyad/GhaniAlzyad/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
+<div align="center">
+
+### Reach Me
+
+<p>
+  <a href="mailto:ghanialzyad@gmail.com">
+    <img src="https://img.shields.io/badge/email-ghanialzyad%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email" />
+  </a>
+  <a href="https://ghani-portofolio-six.vercel.app/">
+    <img src="https://img.shields.io/badge/portfolio-ghani--portofolio--six.vercel.app-3f3f46?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
+  </a>
+  <a href="https://instagram.com/ghanyhahaa">
+    <img src="https://img.shields.io/badge/instagram-%40ghanyhahaa-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0d1117" alt="Instagram" />
+  </a>
+  <a href="https://linkedin.com/in/ghanial-zyad">
+    <img src="https://img.shields.io/badge/linkedin-ghanial--zyad-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d1117" alt="LinkedIn" />
+  </a>
+  <a href="https://discord.com/users/Ev0lt">
+    <img src="https://img.shields.io/badge/discord-Ev0lt-161b22?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=0d1117" alt="Discord" />
+  </a>
+  <a href="https://youtube.com/@Ghani Al-Zyad">
+    <img src="https://img.shields.io/badge/youtube-%40Ghani%20Al--Zyad-161b22?style=for-the-badge&logo=youtube&logoColor=FF0000&labelColor=0d1117" alt="YouTube" />
+  </a>
+</p>
+
+</div>
+
+<div align="center">
+  <sub><em>"Hidup Setiap Hari, Matinya Sekali. Terus Belajar"</em></sub>
+</div>
