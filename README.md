@@ -1,7 +1,7 @@
 <!-- HERO PROFILE CARD -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ghanial-zyad/">
-    <img src="./assets/hero-card.png" width="100%" alt="Ghani al-Zyad | EVOLT" />
+    <img src="./img/hero-card.png" width="100%" alt="Ghani al-Zyad | EVOLT" />
   </a>
 </p>
 
